@@ -4,6 +4,7 @@ Partecipanti:
 Andrea Balasso
 Jari Sciampi
 Francesco Giacomazzi
+Francesco Bonomi
 
 Heroku
 https://hellow-se2.herokuapp.com
