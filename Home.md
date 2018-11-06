@@ -1,13 +1,13 @@
 Welcome to the CartaBianca-SE2 wiki!
 
-Partecipanti:
-Andrea Balasso
-Jari Sciampi
-Francesco Giacomazzi
-Francesco Bonomi
+Partecipanti:<br>
+Andrea Balasso<br>
+Jari Sciampi<br>
+Francesco Giacomazzi<br>
+Francesco Bonomi<br>
 
-Heroku
+Heroku<br>
 https://hellow-se2.herokuapp.com
 
-Apiary
+Apiary<br>
 https://se2proj.docs.apiary.io/
