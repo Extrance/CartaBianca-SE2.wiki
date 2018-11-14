@@ -1,4 +1,6 @@
-<h1>Welcome to the CartaBianca-SE2 wiki!<h1>
+<h1>EXAMS CONTROL SYSTEM</h1>
+
+<h3>Welcome to the CartaBianca-SE2 wiki!<h3>
 
 Partecipanti:<br>
 Andrea Balasso<br>
