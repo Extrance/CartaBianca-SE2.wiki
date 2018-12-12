@@ -6,12 +6,12 @@
 Andrea Balasso<br>
 Jari Sciampi<br>
 Francesco Giacomazzi<br>
-Francesco Bonomi<br>
+Francesco Bonomi<br><br>
 
-Heroku<br>
+<i>Heroku</i><br>
 https://cartabiancase2-automatic.herokuapp.com
 
-Apiary<br>
+<i>Apiary</i><br>
 https://se2proj.docs.apiary.io/
 
 <h3>Concept</h3>
@@ -48,61 +48,63 @@ Page of the specific task, where the user can answer the question and submit the
 <h2>Methods</h2>
 We choose to develop the following methods for each resource<br>
 <h3>Mainpage and /users/ resources</h3>
-<h4>GET /</h4>
-Main page of the website
-<h4>GET /users/</h4>
-In this page it's displayed the list of all users, and anyone can log in or sign up
-<h4>POST /users/</h4>
-This method allows the user to sing up in the website
-<h4>GET /users/:id</h4>
-In this page it's displayed the page of a specific user, what is shown depends on whether who is using the website is logged or not and, if he's logged, whether the page belongs to him or not
-<h4>POST /users/:id</h4>
-With this method an user can unsubscribe from the website and delete his account
-<h4>POST /lin/</h4>
-This method allows the user to log in, providing his correct matricola (id) and password (chosen when first signed up
-<h4>POST /slog/</h4>
-This method allows the user to log off
-<h4>POST /slog/</h4>
+<h4>GET /</h4><ul>
+<li>Main page of the website</ul>
+<h4>GET /users/</h4><ul>
+<li>In this page it's displayed the list of all users, and anyone can log in or sign up</ul>
+<h4>POST /users/</h4><ul>
+<li>This method allows the user to sing up in the website</ul>
+<h4>GET /users/:id</h4><ul>
+<li>In this page it's displayed the page of a specific user, what is shown depends on whether who is using the website is logged or not and, if he's logged, whether the page belongs to him or not</ul>
+<h4>POST /users/:id</h4><ul>
+<li>With this method an user can unsubscribe from the website and delete his account</ul>
+<h4>POST /lin/</h4><ul>
+<li>This method allows the user to log in, providing his correct matricola (id) and password (chosen when first signed up</ul>
+<h4>POST /slog/</h4><ul>
+<li>This method allows the user to log off</ul>
+
 <h3>/exams/ resources</h3>
-<h4>GET /exams/</h4>
-In this page it's displayed the list of all exams, and who's logged in can create new exams or delete exams that he created
-<h4>POST /exams/</h4>
-This method allows the user to create a new exam
-<h4>POST /exams/delete</h4>
-This method allows the user to delete an exam that he owns
-<h4>GET /exams/:id</h4>
-In this page it's displayed the page of a specific exam, what is shown depends on whether who is using the website is logged or not and, if he's logged, whether the exam belongs to him or not
-<h4>POST /exams/:id</h4>
-This method allows the user to add tasks to the exam
+<h4>GET /exams/</h4><ul>
+<li>In this page it's displayed the list of all exams, and who's logged in can create new exams or delete exams that he created</ul>
+<h4>POST /exams/</h4><ul>
+<li>This method allows the user to create a new exam</ul>
+<h4>POST /exams/delete</h4><ul>
+<li>This method allows the user to delete an exam that he owns</ul>
+<h4>GET /exams/:id</h4><ul>
+<li>In this page it's displayed the page of a specific exam, what is shown depends on whether who is using the website is logged or not and, if he's logged, whether the exam belongs to him or not</ul>
+<h4>POST /exams/:id</h4><ul>
+<li>This method allows the user to add tasks to the exam</ul>
+
 <h3>/groups/ resources</h3>
-<h4>GET /exams/</h4>
-In this page it's displayed the list of all groups, and who's logged in can create new groups
-<h4>POST /exams/</h4>
-This method allows the user to create a new group
-<h4>GET /groups/:id</h4>
-In this page it's displayed the page of a specific group, what is shown depends on whether who is using the website is logged or not and, if he's logged, whether he's part of the group or not
-<h4>POST /groups/:id</h4>
-This method allows the user to add users to the group
-<h4>POST /groups/del/:id</h4>
-This method allows the owner of a group to delete the group
+<h4>GET /groups/</h4><ul>
+<li>In this page it's displayed the list of all groups, and who's logged in can create new groups</ul>
+<h4>POST /groups/</h4><ul>
+<li>This method allows the user to create a new group</ul>
+<h4>GET /groups/:id</h4><ul>
+<li>In this page it's displayed the page of a specific group, what is shown depends on whether who is using the website is logged or not and, if he's logged, whether he's part of the group or not</ul>
+<h4>POST /groups/:id</h4><ul>
+<li>This method allows the user to add users to the group</ul>
+<h4>POST /groups/del/:id</h4><ul>
+<li>This method allows the owner of a group to delete the group</ul>
+
 <h3>/tasks/ resources</h3>
-<h4>GET /tasks/</h4>
-In this page it's displayed the list of all tasks, and who's logged in can create new tasks
-<h4>POST /tasks/</h4>
-This method allows the user to decide the type of the task he wants to create
-<h4>GET /tasks/open</h4>
-This method allows the user to choose the parameters of the open task he wants to create
-<h4>POST /tasks/open</h4>
-This method allows the user to create an open answer task
-<h4>GET /tasks/single</h4>
-This method allows the user to choose the parameters of the single choice task he wants to create
-<h4>POST /tasks/single</h4>
-This method allows the user to create a single choice task
-<h4>GET /tasks/multi</h4>
-This method allows the user to choose the parameters of the multiple choice task he wants to create
-<h4>POST /tasks/multi</h4>
-This method allows the user to create a multiple choice task
-<h4>GET /tasks/:id</h4>
-Display a specific task
-<h4>POST /tasks/:id</h4>
-This method allows the user to answer to the task
+<h4>GET /tasks/</h4><ul>
+<li>In this page it's displayed the list of all tasks, and who's logged in can create new tasks</ul>
+<h4>POST /tasks/</h4><ul>
+<li>This method allows the user to decide the type of the task he wants to create</ul>
+<h4>GET /tasks/open</h4><ul>
+<li>This method allows the user to choose the parameters of the open task he wants to create</ul>
+<h4>POST /tasks/open</h4><ul>
+<li>This method allows the user to create an open answer task</ul>
+<h4>GET /tasks/single</h4><ul>
+<li>This method allows the user to choose the parameters of the single choice task he wants to create</ul>
+<h4>POST /tasks/single</h4><ul>
+<li>This method allows the user to create a single choice task</ul>
+<h4>GET /tasks/multi</h4><ul>
+<li>This method allows the user to choose the parameters of the multiple choice task he wants to create</ul>
+<h4>POST /tasks/multi</h4><ul>
+<li>This method allows the user to create a multiple choice task</ul>
+<h4>GET /tasks/:id</h4><ul>
+<li>Display a specific task</ul>
+<h4>POST /tasks/:id</h4><ul>
+<li>This method allows the user to answer to the task</ul>
